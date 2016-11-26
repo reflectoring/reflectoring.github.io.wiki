@@ -1,9 +1,9 @@
-https://unsplash.com/
-https://www.flickr.com/search/?license=2%2C3%2C4%2C5%2C6%2C9
-http://www.publicdomainpictures.net/
-http://magdeleine.co/license/cc0/
-http://www.oldbookillustrations.com/
-http://realisticshots.com/
-http://startupstockphotos.com/
-http://publicdomainarchive.com/
-http://negativespace.co/
+* https://unsplash.com/
+* https://www.flickr.com/search/?license=2%2C3%2C4%2C5%2C6%2C9
+* http://www.publicdomainpictures.net/
+* http://magdeleine.co/license/cc0/
+* http://www.oldbookillustrations.com/
+* http://realisticshots.com/
+* http://startupstockphotos.com/
+* http://publicdomainarchive.com/
+* http://negativespace.co/
