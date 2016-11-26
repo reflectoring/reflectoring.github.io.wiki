@@ -5,3 +5,5 @@
 5. edit the source files
 6. run `bundle exec jekyll serve` to test changes on http://localhost:4000
 7. push changes to github to publish them
+
+Getting Started with the Skinny Bones Theme: https://mmistakes.github.io/skinny-bones-jekyll/getting-started/
